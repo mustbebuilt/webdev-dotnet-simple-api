@@ -1,0 +1,55 @@
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# .NET / C# Build Outputs & Tooling
+# ==========================================
+**/[Bb]in/
+**/[Oo]bj/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.sln.docstates
+
+# Visual Studio & VS Code IDE
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.ide
+
+# ==========================================
+# Node.js / Frontend (React & Vite)
+# ==========================================
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.local
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# SQLite Temporary Files (Keep .db, ignore locks/journals)
+# ==========================================
+*.db-journal
+*.db-wal
+*.db-shm

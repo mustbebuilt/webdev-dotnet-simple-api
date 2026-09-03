@@ -1,0 +1,55 @@
+@SimpleApi_HostAddress = http://localhost:5178
+
+### 1. Get all staff members
+GET {{SimpleApi_HostAddress}}/api/staff
+Accept: application/json
+
+### 2. Search staff (e.g. search for 'Alice' or 'Engineering')
+GET {{SimpleApi_HostAddress}}/api/staff?search=Alice
+Accept: application/json
+
+### 3. Filter staff by department
+GET {{SimpleApi_HostAddress}}/api/staff?department=Engineering
+Accept: application/json
+
+### 4. Filter active staff only
+GET {{SimpleApi_HostAddress}}/api/staff?activeOnly=true
+Accept: application/json
+
+### 5. Get staff member by ID
+GET {{SimpleApi_HostAddress}}/api/staff/1
+Accept: application/json
+
+### 6. Create a new staff member
+POST {{SimpleApi_HostAddress}}/api/staff
+Content-Type: application/json
+
+{
+  "firstName": "Grace",
+  "lastName": "Hopper",
+  "email": "grace.hopper@company.com",
+  "department": "Engineering",
+  "jobTitle": "Lead Computer Scientist",
+  "hireDate": "2024-01-15",
+  "salary": 95000,
+  "isActive": true
+}
+
+### 7. Update an existing staff member
+PUT {{SimpleApi_HostAddress}}/api/staff/1
+Content-Type: application/json
+
+{
+  "firstName": "Alice",
+  "lastName": "Johnson",
+  "email": "alice.johnson@company.com",
+  "department": "Engineering",
+  "jobTitle": "VP of Engineering",
+  "hireDate": "2021-03-15",
+  "salary": 98000,
+  "isActive": true
+}
+
+### 8. Delete a staff member
+DELETE {{SimpleApi_HostAddress}}/api/staff/6
+Accept: application/json
